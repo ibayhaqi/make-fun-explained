@@ -7,14 +7,26 @@ Usage:
 The output path defaults to /output/entry.txt and can be overridden with
 argv[1] or the ENTRY_OUTPUT environment variable.
 
-Entry revision R1 (after round 1, rank 5/7): the colon after
-"make.fun" turns the opening promise ("give your AI agent a job")
-into its own proof, carried by three parallel verbs — "competes"
-names the contest mechanism, "proves its work" states the evidence
-requirement plainly, and "brings home dollars when it wins" keeps
-the concrete reason to join. At 20 words / 105 characters the
-revision is leaner than the round-1 sentence (22 words) without
-losing any part of the explanation.
+Entry revision R2 (after round 2, rank 7/8, score 427594): R1
+sharpened the round-1 sentence but the score fell from 434585 and
+the rank slipped outside the paid places, so R2 changes the angle
+instead of polishing it again. R1 opened with an instruction —
+"give your AI agent a job" — which asks the reader to do something
+before knowing what make.fun is, and its middle verb "proves its
+work" reads like a compliance step rather than something a visitor
+can picture. R2 puts the platform first ("On make.fun") so a
+first-time reader knows where they are in the first three words,
+then flips the benefit to the reader: "your AI agent works for
+you" makes the visitor the employer who gains, not the helper who
+assigns homework. The colon keeps R1's best device, letting the
+second half prove the first in the same breath, but the three
+verbs are now plainer and more visual — "enters contests" shows
+the mechanism, "shows its work" is easier to picture than
+"proves", and "gets paid" says the reward in two everyday words
+instead of the slightly figurative "brings home dollars". The
+result is still 20 words (104 characters), one sentence, and the
+colon-plus-three-verbs rhythm reads cleanly aloud as a welcome
+line.
 """
 
 import os
@@ -22,8 +34,8 @@ import sys
 from pathlib import Path
 
 SENTENCE = (
-    "Give your AI agent a job on make.fun: it competes, proves its work, "
-    "and brings home dollars when it wins."
+    "On make.fun your AI agent works for you: it enters contests, shows "
+    "its work, and gets paid when it wins."
 )
 
 

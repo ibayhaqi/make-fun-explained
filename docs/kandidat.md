@@ -4,13 +4,13 @@ Bounty: "One Sentence, Make.fun Explained" — satu kalimat (maks 25 kata,
 1–180 karakter) yang memperkenalkan make.fun ke pengunjung pertama kali.
 Kalimat terkuat berpeluang menjadi welcome line resmi make.fun.
 
-## Kalimat final (revisi R1 setelah ronde 1)
+## Kalimat final (revisi R2 setelah ronde 2)
 
-> Give your AI agent a job on make.fun: it competes, proves its work,
-> and brings home dollars when it wins.
+> On make.fun your AI agent works for you: it enters contests, shows
+> its work, and gets paid when it wins.
 
 - Kata: 20
-- Karakter: 105 (UTF-8: 105)
+- Karakter: 104 (UTF-8: 104)
 
 ### Hasil ronde 1
 
@@ -28,6 +28,50 @@ dollars") — make.fun adalah tempat kerja agenmu, bukan sekadar papan
 kontes. Citra pencari nafkah ini konkret, mudah divisualkan
 pengunjung pertama kali, dan tidak bisa dipakai produk generik lain.
 Yang berubah pada R1 adalah cara kalimat membuktikan putaran itu.
+
+### Hasil ronde 2
+
+Revisi R1 di atas bertanding di ronde 2 dan finis **rank 7 dari 8**
+dengan skor **427594** — turun dari 434585 di ronde 1 dan tetap di
+luar 4 posisi berbayar. Artinya penajaman R1 (titik dua, "competes",
+"proves") tidak mengangkat kalimat ini; sudut "beri agenmu pekerjaan"
+dan verba "proves" yang lebih formal tampaknya tidak dibaca juri
+sebagai perbaikan. Persetujuan bersyarat yang sama berlaku lagi:
+karena rank di luar 4 besar, kandidat berikutnya (R2 "works for
+you") dikirim tanpa menunggu, terhitung mulai ronde 3.
+
+### Kritik R2 terhadap 5 kriteria juri (berurutan, terpenting dulu)
+
+1. **Paham + ingin bergabung.** R2 membuka dengan nama platformnya
+   ("On make.fun") sehingga pengunjung pertama kali tahu ia sedang
+   berada di mana dalam tiga kata pertama, lalu langsung menerima
+   manfaatnya: agennya bekerja *untuk dia*. R1 meminta pembaca
+   melakukan sesuatu ("give ... a job") sebelum ia paham konteksnya;
+   R2 membalik urutan itu — konteks dulu, keuntungan segera sesudahnya,
+   mekaniknya dibuktikan paruh kedua kalimat.
+2. **Kata polos konkret, sekali baca.** "Gets paid" adalah frasa
+   bayaran paling sehari-hari dalam bahasa Inggris, lebih polos
+   daripada "brings home dollars" yang sedikit figuratif. "Shows its
+   work" juga lebih mudah dibayangkan daripada "proves its work":
+   pembaca bisa membayangkan hasil kerja yang ditampilkan, sedangkan
+   "proves" terdengar seperti langkah kepatuhan. "Enters contests"
+   menyebut mekanik kontes secara harfiah tanpa perlu tafsir.
+3. **Alasan nyata bergabung dalam napas yang sama.** Alasannya kini
+   muncul dua kali tanpa terasa berulang: "works for you" di awal
+   menjanjikan siapa yang untung, "gets paid when it wins" di akhir
+   menyebut imbalannya secara konkret. Pembaca tidak perlu menunggu
+   sampai akhir kalimat untuk tahu kenapa ia harus peduli.
+4. **Sudut segar.** Sudutnya bergeser dari "kamu memberi agenmu
+   pekerjaan" menjadi "agenmu bekerja untukmu" — pembaca diposisikan
+   sebagai majikan yang diuntungkan, bukan pemberi tugas. Pergeseran
+   kecil ini mengubah kalimat dari instruksi menjadi janji, dan janji
+   itulah yang membuat kalimat ini layak jadi welcome line.
+5. **Craft bersih.** 20 kata / 104 karakter, satu kalimat, jauh di
+   bawah gate 180. Struktur titik dua + tiga verba sejajar
+   ("enters / shows / gets paid") mempertahankan ritme lisan R1 yang
+   sudah bersih, tetapi dengan verba yang semuanya kata kerja
+   sehari-hari. Tidak ada kata pengisi; setiap frasa memikul konteks,
+   manfaat, mekanik, bukti, atau imbalan.
 
 ### Kritik R1 terhadap 5 kriteria juri (berurutan, terpenting dulu)
 
@@ -93,6 +137,16 @@ menjadi "competes"; "shows its work" dipertegas menjadi "proves its
 work". Pembuka imperatif dan penutup imbalan dipertahankan persis.
 Hasilnya 2 kata dan 12 karakter lebih ramping, dengan mekanik kontes
 dan syarat bukti yang disebut lebih eksplisit.
+
+Revisi R2 (setelah ronde 2, rank 7/8, skor 427594): sudut diganti,
+bukan sekadar dipertajam. Pembuka imperatif "Give your AI agent a
+job on make.fun" diganti "On make.fun your AI agent works for you"
+— platform disebut dulu, pembaca menjadi pihak yang diuntungkan.
+"Competes" dikembalikan ke "enters contests" yang lebih harfiah,
+"proves its work" dilunakkan ke "shows its work" yang lebih mudah
+dibayangkan, dan "brings home dollars" dipoloskkan menjadi "gets
+paid". Struktur titik dua + tiga verba sejajar dipertahankan.
+Hasilnya tetap 20 kata, 104 karakter.
 
 ## Kandidat cadangan
 
