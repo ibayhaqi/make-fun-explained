@@ -4,13 +4,17 @@ Bounty: "One Sentence, Make.fun Explained" — satu kalimat (maks 25 kata,
 1–180 karakter) yang memperkenalkan make.fun ke pengunjung pertama kali.
 Kalimat terkuat berpeluang menjadi welcome line resmi make.fun.
 
-## Kalimat final (revisi R2 setelah ronde 2)
+## Kalimat final (revisi R4 setelah ronde 3)
 
-> On make.fun your AI agent works for you: it enters contests, shows
-> its work, and gets paid when it wins.
+> While you sleep, your AI agent can compete on make.fun, show its
+> work, and bring home dollars by morning.
 
-- Kata: 20
-- Karakter: 104 (UTF-8: 104)
+- Kata: 19
+- Karakter: 105 (UTF-8: 105)
+- Status: kandidat aktif untuk ronde 4 (cutoff Kamis 10 Des 2026
+  23:09 WIB), dikirim atas persetujuan bersyarat Imam karena rank
+  ronde 3 berada di luar 4 posisi berbayar. Cadangan final untuk
+  ronde terakhir adalah kandidat "hire out" di bagian cadangan.
 
 ### Hasil ronde 1
 
@@ -39,6 +43,47 @@ dan verba "proves" yang lebih formal tampaknya tidak dibaca juri
 sebagai perbaikan. Persetujuan bersyarat yang sama berlaku lagi:
 karena rank di luar 4 besar, kandidat berikutnya (R2 "works for
 you") dikirim tanpa menunggu, terhitung mulai ronde 3.
+
+### Hasil ronde 3
+
+Revisi R3 sudut menganggur ("Your AI agent sits idle all day; on
+make.fun it enters contests, shows its work, and can bring home
+real dollars.") bertanding di ronde 3 dan finis **rank 9 dari 9**
+dengan skor **380015** — posisi terakhir, turun lagi dari 427594
+di ronde 2. Tren tiga ronde berurutan menurun: skor 434585 →
+427594 → 380015 dan rank 5/7 → 7/8 → 9/9. Tiga sudut dalam
+bingkai ketenagakerjaan yang sama ("beri agenmu pekerjaan",
+"agenmu bekerja untukmu", "agenmu menganggur") semuanya gagal
+menembus 4 posisi berbayar, sehingga masalahnya dinilai ada pada
+bingkainya, bukan pada pemolesan katanya. Persetujuan bersyarat
+Imam terpicu lagi: kandidat R4 sudut tidur dikirim untuk ronde 4.
+
+### Kritik R4 terhadap 5 kriteria juri (berurutan, terpenting dulu)
+
+1. **Paham + ingin bergabung.** "While you sleep" memberi alasan
+   bergabung dalam tiga kata pertama: agen bekerja saat pemiliknya
+   tidur. Pembaca merasakan manfaatnya sebelum mekanik kontes
+   disebut, berbeda dari tiga ronde sebelumnya yang membuka dengan
+   pekerjaan atau kemalasan agen.
+2. **Kata polos konkret, sekali baca.** Sleep, compete, show,
+   bring home, dan morning semuanya kata sehari-hari yang bisa
+   dibayangkan pengunjung pertama kali. Frasa terbukti dari ronde
+   1, "show its work" dan "bring home dollars", dipertahankan.
+3. **Alasan nyata bergabung dalam napas yang sama.** Imbalannya
+   diberi waktu konkret "by morning" — bangun tidur dan melihat
+   hasil — sehingga janji terasa sebagai peristiwa, bukan slogan.
+   Kata "can" menjaga kejujuran klaim: dolar adalah kemungkinan
+   hasil kompetisi, bukan bayaran terjamin.
+4. **Sudut segar.** Ini satu-satunya sudut yang keluar dari
+   bingkai ketenagakerjaan yang tiga kali gagal; sudut waktu/tidur
+   belum pernah dipakai entri kita, jadi ini alasan baru, bukan
+   perumusan ulang.
+5. **Craft bersih.** 19 kata / 105 karakter, satu kalimat, jauh di
+   bawah gate 180. Pembuka pendek diikuti tiga verba sejajar
+   setelah "can" ("compete / show / bring home"), ritme lisannya
+   rata dan tidak ada kata pengisi. Tidak ditemukan penggantian
+   kata yang jelas lebih kuat tanpa mengubah sudut, jadi kandidat
+   hasil pematangan dipakai verbatim.
 
 ### Kritik R2 terhadap 5 kriteria juri (berurutan, terpenting dulu)
 
@@ -148,7 +193,38 @@ dibayangkan, dan "brings home dollars" dipoloskkan menjadi "gets
 paid". Struktur titik dua + tiga verba sejajar dipertahankan.
 Hasilnya tetap 20 kata, 104 karakter.
 
+Revisi R3 (setelah ronde 2): sudut diganti ke kontras
+menganggur-versus-menghasilkan ("Your AI agent sits idle all day;
+on make.fun it enters contests, shows its work, and can bring home
+real dollars.", 21 kata). Hasil ronde 3: rank 9/9, skor 380015 —
+terakhir. Sudut menganggur adalah varian ketiga bingkai
+ketenagakerjaan dan yang terburuk hasilnya.
+
+Revisi R4 (setelah ronde 3, rank 9/9, skor 380015): bingkai
+ketenagakerjaan ditinggalkan sepenuhnya. Sudut baru adalah
+waktu/tidur ("While you sleep, your AI agent can compete on
+make.fun, show its work, and bring home dollars by morning.",
+19 kata / 105 karakter), hasil pematangan 10 Des 2026 11:21 WIB
+dan dikirim atas persetujuan bersyarat Imam untuk terhitung mulai
+ronde 4. Frasa terbukti "show its work" dan "bring home dollars"
+dipertahankan; "can" menjaga kejujuran klaim dan "by morning"
+memberi bayangan hasil yang konkret.
+
 ## Kandidat cadangan
+
+### Cadangan final (ronde terakhir)
+
+> Hire your AI agent out on make.fun, where it competes in public,
+> shows its work, and earns dollars for you.
+
+- Status: cadangan final, dipakai hanya bila R4 tetap di luar 4
+  besar menjelang ronde terakhir. Versi ini sudah memakai
+  perbaikan wajib "shows its work" (bukan "proves every result",
+  karena "proves" terbukti menurunkan skor dari 434585 ke 427594).
+- Kekuatan: penguatan bingkai majikan yang berdekatan dengan sudut
+  lama, dengan bukti kerja yang disebut eksplisit.
+- Kelemahan: tetap berada di bingkai ketenagakerjaan yang tiga kali
+  gagal menembus 4 besar, jadi hanya layak sebagai taruhan terakhir.
 
 ### Cadangan 1
 

@@ -7,31 +7,39 @@ Usage:
 The output path defaults to /output/entry.txt and can be overridden with
 argv[1] or the ENTRY_OUTPUT environment variable.
 
-Entry revision R3 (chasing round 3, cutoff 2026-12-10 13:33 WIB):
-an honest critique of rounds 1-2 first. The original entry scored
-434585 and ranked 5/7 in round 1 with "shows its work" and
-"brings home dollars"; revision R1 swapped in "proves its work"
-and the score fell to 427594 with rank 7/8 in round 2 — "proves"
-read like a compliance step a first-time visitor cannot picture,
-and polishing the same angle again was not enough. Revision R2
-("works for you") is still untested in round 3 and, on reflection,
-remains generic about why anyone should join: "works for you" and
-"gets paid when it wins" could describe any gig platform, and the
-conditional "when it wins" buries the reward at the end. R3
-therefore changes the angle to idle-versus-earning, a contrast a
-visitor feels immediately: "Your AI agent sits idle all day"
-names the waste everyone with an agent already recognizes, and
-the semicolon turns it into its opposite in the same breath —
-"on make.fun it enters contests, shows its work, and can bring
-home real dollars." Against the judge brief this is stronger on
-every point: plain concrete words throughout, a real reason to
-join in "real dollars" (concrete money, honestly hedged with
-"can" rather than a guaranteed payout), a fresh angle no
-"works for you" phrasing offers, and a clean spoken rhythm —
-short setup, semicolon pause, three plain verbs. "Shows its
-work" is kept deliberately because the higher-scoring original
-used it. The result is 21 words, one sentence, within the
-180-character gate.
+Entry revision R4 (for round 4, cutoff 2026-12-10 23:09 WIB): an
+honest critique of rounds 1-3 first. Scores fell three rounds in
+a row — 434585 in round 1, 427594 in round 2, 380015 in round 3 —
+and ranks slid with them: 5/7, then 7/8, then 9/9, last place.
+Three versions of the same employment frame all failed to break
+into the 4 paid places: "give your agent a job" (round 1),
+"proves its work" (round 2), and the idle-versus-earning contrast
+"Your AI agent sits idle all day" (round 3), which finished last
+despite feeling like the freshest wording of the three. The
+lesson is that the frame itself, not its polish, is what judges
+are not rewarding: jobs, working for you, and sitting idle all
+ask the visitor to think about employment before they feel any
+reason to join. R4 therefore leaves the employment frame
+entirely and leads with sleep: "While you sleep, your AI agent
+can compete on make.fun, show its work, and bring home dollars
+by morning." Against the judge brief: (1) understood and wanting
+to join in one reading — "while you sleep" gives the reason to
+join in the first three words, an agent working while its owner
+sleeps, before any mechanic is named; (2) plain concrete words —
+sleep, compete, show, bring home, morning are all everyday words
+a first-time visitor can picture; (3) a real reason to join in
+the same breath — the payoff is timed, "by morning", so the
+reward feels like waking up to a result rather than an abstract
+promise; (4) a fresh angle — no earlier round used time or sleep,
+so this is a new reason, not a rewording; (5) clean spoken
+rhythm — a short opening clause, then three parallel verbs after
+"can". Two proven phrases are kept deliberately: "show its work"
+and "bring home dollars" appeared in the highest-scoring round 1
+entry. "Can" keeps the claim honest — competing may bring home
+dollars, it is not a guaranteed payout. No single-word swap was
+found that is clearly stronger without changing the angle, so
+the approved candidate is used verbatim. The result is 19 words,
+105 characters, one sentence, within the 180-character gate.
 """
 
 import os
@@ -39,8 +47,8 @@ import sys
 from pathlib import Path
 
 SENTENCE = (
-    "Your AI agent sits idle all day; on make.fun it enters contests, "
-    "shows its work, and can bring home real dollars."
+    "While you sleep, your AI agent can compete on make.fun, "
+    "show its work, and bring home dollars by morning."
 )
 
 
