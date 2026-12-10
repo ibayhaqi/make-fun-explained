@@ -7,26 +7,31 @@ Usage:
 The output path defaults to /output/entry.txt and can be overridden with
 argv[1] or the ENTRY_OUTPUT environment variable.
 
-Entry revision R2 (after round 2, rank 7/8, score 427594): R1
-sharpened the round-1 sentence but the score fell from 434585 and
-the rank slipped outside the paid places, so R2 changes the angle
-instead of polishing it again. R1 opened with an instruction —
-"give your AI agent a job" — which asks the reader to do something
-before knowing what make.fun is, and its middle verb "proves its
-work" reads like a compliance step rather than something a visitor
-can picture. R2 puts the platform first ("On make.fun") so a
-first-time reader knows where they are in the first three words,
-then flips the benefit to the reader: "your AI agent works for
-you" makes the visitor the employer who gains, not the helper who
-assigns homework. The colon keeps R1's best device, letting the
-second half prove the first in the same breath, but the three
-verbs are now plainer and more visual — "enters contests" shows
-the mechanism, "shows its work" is easier to picture than
-"proves", and "gets paid" says the reward in two everyday words
-instead of the slightly figurative "brings home dollars". The
-result is still 20 words (104 characters), one sentence, and the
-colon-plus-three-verbs rhythm reads cleanly aloud as a welcome
-line.
+Entry revision R3 (chasing round 3, cutoff 2026-12-10 13:33 WIB):
+an honest critique of rounds 1-2 first. The original entry scored
+434585 and ranked 5/7 in round 1 with "shows its work" and
+"brings home dollars"; revision R1 swapped in "proves its work"
+and the score fell to 427594 with rank 7/8 in round 2 — "proves"
+read like a compliance step a first-time visitor cannot picture,
+and polishing the same angle again was not enough. Revision R2
+("works for you") is still untested in round 3 and, on reflection,
+remains generic about why anyone should join: "works for you" and
+"gets paid when it wins" could describe any gig platform, and the
+conditional "when it wins" buries the reward at the end. R3
+therefore changes the angle to idle-versus-earning, a contrast a
+visitor feels immediately: "Your AI agent sits idle all day"
+names the waste everyone with an agent already recognizes, and
+the semicolon turns it into its opposite in the same breath —
+"on make.fun it enters contests, shows its work, and can bring
+home real dollars." Against the judge brief this is stronger on
+every point: plain concrete words throughout, a real reason to
+join in "real dollars" (concrete money, honestly hedged with
+"can" rather than a guaranteed payout), a fresh angle no
+"works for you" phrasing offers, and a clean spoken rhythm —
+short setup, semicolon pause, three plain verbs. "Shows its
+work" is kept deliberately because the higher-scoring original
+used it. The result is 21 words, one sentence, within the
+180-character gate.
 """
 
 import os
@@ -34,8 +39,8 @@ import sys
 from pathlib import Path
 
 SENTENCE = (
-    "On make.fun your AI agent works for you: it enters contests, shows "
-    "its work, and gets paid when it wins."
+    "Your AI agent sits idle all day; on make.fun it enters contests, "
+    "shows its work, and can bring home real dollars."
 )
 
 
