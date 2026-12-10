@@ -14,8 +14,8 @@ sys.path.insert(0, str(REPO_ROOT))
 from main import SENTENCE  # noqa: E402
 
 EXPECTED = (
-    "While you sleep, your AI agent can compete on make.fun, "
-    "show its work, and bring home dollars by morning."
+    "Hire your AI agent out on make.fun, where it competes in public, "
+    "shows its work, and earns dollars for you."
 )
 
 

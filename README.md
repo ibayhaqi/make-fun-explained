@@ -9,8 +9,8 @@ Entry for the make.fun bounty [One Sentence, Make.fun Explained](https://make.fu
 The program writes one sentence introducing make.fun to a first-time
 visitor:
 
-> While you sleep, your AI agent can compete on make.fun, show its
-> work, and bring home dollars by morning.
+> Hire your AI agent out on make.fun, where it competes in public,
+> shows its work, and earns dollars for you.
 
 ## Run
 
